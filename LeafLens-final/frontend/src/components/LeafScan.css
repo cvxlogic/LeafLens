@@ -1,0 +1,108 @@
+.leafscan {
+  min-width: 0; padding: clamp(16px, 2vw, 26px); border: 1px solid #ded3b8;
+  border-radius: 22px; color: #234530; background: linear-gradient(125deg,#fffdf6,#f6f0df);
+  box-shadow: 0 6px 20px #4b41200b;
+}
+.leafscan header, .leafscan footer, .leafscan-tools {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 9px;
+}
+.leafscan h2 { margin: 0; font: 600 clamp(24px, 2.5vw, 36px)/1.2 Georgia, serif; }
+.leafscan header span, .leafscan small { font-size: 12px; color: #53634e; }
+.leafscan > p { margin: 8px 0 14px; font-size: 14px; }
+.leafscan-body {
+  display: grid; grid-template-columns: minmax(0,1fr);
+  align-items: start; gap: 16px; padding: 16px 0; border-block: 1px solid #ded5bc;
+}
+.leafscan-preview { overflow: hidden; border-radius: 14px; background: #e7eadb; }
+.leafscan-preview > img, .leafscan-empty { display: block; width: 100%; height: clamp(170px,19vw,255px); }
+.leafscan-preview > img { object-fit: contain; }
+.leafscan button { cursor: pointer; font: inherit; }
+.leafscan button:focus-visible { outline: 3px solid #6c874b; outline-offset: 2px; }
+.leafscan-empty {
+  border: 1px dashed #a4ae88; border-radius: 12px; background: #edf0df; color: #315439;
+}
+.leafscan-empty strong, .leafscan-empty small { display: block; }
+.leafscan-empty strong { font: 600 22px Georgia, serif; margin-bottom: 6px; }
+.leafscan-tools { padding: 10px; font-size: 13px; background: #faf8ee; }
+.leafscan-tools button { text-decoration: underline; }
+.leafscan footer { padding-top: 14px; }
+.leafscan-submit { background: #245238; color: white; border-radius: 10px; padding: 10px 18px; }
+.leafscan button:disabled { opacity: .55; cursor: default; }
+@media (max-width: 700px) {
+  .leafscan-body { grid-template-columns: 1fr; }
+  .leafscan-preview > img, .leafscan-empty { height: 170px; }
+}
+.leafscan-empty {
+  background: linear-gradient(90deg,#f7f5e8f7 12%,#f7f5e8dc 60%,#f7f5e855),
+    url("../assets/images/dashboard/botanical-header.png") center right / cover;
+}
+/* Before the first photo is selected */
+.leafscan-body:has(.leafscan-empty) {
+  grid-template-columns: minmax(0, 1fr);
+  padding: 12px 0;
+  border-bottom: 0;
+}
+
+
+.leafscan-body:has(.leafscan-empty) .leafscan-preview {
+  overflow: visible;
+  background: transparent;
+}
+
+.leafscan .leafscan-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 100%;
+  height: auto;
+  min-height: 126px;
+  padding: 18px;
+  border: 1px dashed #a6b397;
+  border-radius: 14px;
+  background: #f1f4e9;
+  color: #254a33;
+}
+
+.leafscan .leafscan-empty strong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  margin: 0;
+  padding: 0 20px;
+  border-radius: 10px;
+  background: #285539;
+  color: #fffdf5;
+  font: 600 14px/1.2 inherit;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.leafscan .leafscan-empty:hover {
+  border-color: #5e805b;
+  background: #eaf0df;
+}
+
+.leafscan .leafscan-empty small {
+  color: #52634f;
+  font-size: 13px;
+}
+
+.leafscan:has(.leafscan-empty) footer {
+  padding-top: 2px;
+}
+
+/* Show the analysis action once there is a photo to work with. */
+.leafscan:has(.leafscan-empty) .leafscan-submit {
+  display: none;
+}
+
+.leafscan-model-note {
+  margin: 8px 0 0;
+  color: #667260;
+  font-size: 12px;
+  line-height: 1.5;
+}

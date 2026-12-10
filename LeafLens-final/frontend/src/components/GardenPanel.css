@@ -1,0 +1,71 @@
+.garden-diary {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  box-sizing: border-box;
+  width: min(430px, 100%);
+  max-width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow-y: auto;
+  padding: 26px;
+  border: 0;
+  border-left: 1px solid #dcd2b9;
+  background: #fffcf4;
+  color: #244530;
+  box-shadow: -12px 0 36px #263d251a;
+}
+
+.garden-diary::backdrop { background: #18291e55; }
+
+.garden-diary-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  border-bottom: 1px solid #ded6c1;
+  padding-bottom: 18px;
+}
+
+.garden-diary h2, .garden-diary h3 {
+  font-family: Georgia, serif;
+  color: #23432b;
+}
+
+.garden-diary h2 { margin: 5px 0 0; font-size: 30px; overflow-wrap: anywhere; }
+.garden-diary h3 { margin: 0 0 10px; font-size: 20px; }
+.garden-diary section { padding: 20px 0; border-bottom: 1px solid #e7dfcc; }
+.garden-diary p { margin: 7px 0; line-height: 1.6; font-size: 14px; }
+.garden-diary small { color: #56654e; }
+.garden-diary button, .garden-diary summary { cursor: pointer; }
+.garden-diary summary { padding: 8px 0; font-weight: 600; }
+.garden-form { display: grid; gap: 16px; padding-top: 22px; }
+.garden-form label { display: grid; gap: 6px; font-size: 14px; }
+
+.garden-form input, .garden-form select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #c9cfb8;
+  border-radius: 9px;
+  background: #fffef9;
+  color: #244530;
+  font: inherit;
+}
+
+.garden-action {
+  margin-top: 16px;
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #285338;
+  color: white;
+  font-weight: 600;
+}
+
+.garden-scan-photos { display: flex; flex-wrap: wrap; gap: 6px; }
+.garden-scan-photos img {
+  width: 62px;
+  height: 62px;
+  object-fit: cover;
+  border-radius: 8px;
+}

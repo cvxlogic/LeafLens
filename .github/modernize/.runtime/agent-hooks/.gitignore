@@ -1,0 +1,37 @@
+# Node.js
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+backend/inference/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*.pem
+
+# Datasets
+datasets/
+data/
+
+# Model weights
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.safetensors
+*.onnx
+
+# Other files
+*.zip
+*.log
+.DS_Store
